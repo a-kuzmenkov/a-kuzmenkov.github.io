@@ -4,6 +4,9 @@
 # Tutorial: https://docs.hugoblox.com/tutorial/
 # Documentation: https://docs.hugoblox.com/
 # ══════════════════════════════════════════════════════════════════════════════
+# Set to true to re-enable the existing Yandex Metrika counter.
+yandex_metrika_enabled: false
+
 hugoblox:
   schema: "2.0"
 
